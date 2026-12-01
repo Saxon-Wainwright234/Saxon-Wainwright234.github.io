@@ -29,6 +29,7 @@ title: "Troubleshooting"
 | --- | --- | --- |
 | Hidden with Super+Shift+Space | Press it again | — |
 | Killed at startup by the theme script's reload signal (fixed 2026-11-30) | `pgrep -a waybar` shows nothing after boot | `waybar &`. The fix in `apply.sh` skips any Waybar younger than 5 s — make sure it's still there |
+| Killed at startup by battery-care's "refresh power icon" signal (fixed 2026-12-01). A refresh signal in Waybar's first ~50 ms kills it (tested) | Same as above | `battery-care.sh` now also skips Waybar younger than 5 s. **Any new script that signals Waybar must do the same** |
 | Config error | Run `waybar` in a terminal | Fix the error it prints in `config.jsonc` / `style.css` |
 | A typo in `hyprland.lua` stopped autostart (`h1.` instead of `hl.`) | `hyprctl configerrors` | Fix the line, `hyprctl reload` |
 
