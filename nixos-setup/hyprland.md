@@ -84,7 +84,7 @@ hypridle is **not** here; it runs as a systemd user service.
 | Super+Return | Terminal (kitty) |
 | Super+Space | App launcher (wofi) |
 | Super+Shift+F / B / N | File manager / Firefox / Neovim |
-| Super+Shift+T / M | btop / Spotify (Spotify not installed) |
+| Super+Shift+T / M | btop / Spotify |
 | Super+Shift+O | Obsidian (`appimage-run ~/Applications/Obsidian.AppImage`) |
 
 ### Windows
@@ -124,7 +124,7 @@ hypridle is **not** here; it runs as a systemd user service.
 | Super+Ctrl+N | Do Not Disturb on/off |
 | Super+C / V / X | Copy / paste / cut (works in any app, like Omarchy) |
 | Super+Ctrl+V | Clipboard history |
-| Print / Shift+Print | Screenshot area / whole screen → **clipboard only** |
+| Print / Shift+Print | Screenshot area / whole screen → `~/Pictures/Screenshots` + clipboard |
 | Alt+Print / Alt+Shift+Print | Record area / whole screen (press again to stop) → `~/Videos/Recordings` |
 | Super+Ctrl+Shift+Space | Theme menu |
 | Super+Ctrl+Space / Super+Ctrl+W | Next wallpaper / wallpaper picker |

@@ -93,3 +93,6 @@ title: "Apps and Tools"
 
 ## Other apps
 Firefox (default browser), VS Code, btop (Super+Shift+T), pavucontrol, blueman, GNOME's apps (Files, Calendar) from the GNOME install.
+
+- **Spotify** — in the `#Apps` list of `configuration.nix` (needs `allowUnfree`, already on). Super+Shift+M or the app launcher. **(added 2026-12-02)**
+- **Steam** — `programs.steam.enable = true;` (also sets up 32-bit graphics libraries and controller support). Open from the app launcher. **(added 2026-12-03)**
